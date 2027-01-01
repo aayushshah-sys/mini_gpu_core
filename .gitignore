@@ -1,1 +1,16 @@
 vivado/
+Vivado/
+
+# Simulator output, if a tool is run from inside the repo
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+
+# Keys
+.env*
+*.pem
+*.key

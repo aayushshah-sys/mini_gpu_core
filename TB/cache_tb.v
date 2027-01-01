@@ -30,8 +30,6 @@ cache dut (.clk(clk), .rst(rst), .en_change(en_change), .addy(addy), .change_dat
 
 always #5 clk = ~clk;
 
-always #5 clk = ~clk;
-
 initial begin
     // reset and start all at 0
     clk = 0; rst = 1; en_change = 0; addy = 0; change_data = 0;

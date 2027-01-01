@@ -1,0 +1,2 @@
+# Keep scripts working on Windows
+*.sh text eol=lf
